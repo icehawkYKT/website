@@ -1,8 +1,9 @@
 name: Run parser
 
 on:
-  schedule:
-    - cron: '17 * * * *'
+  # Расписание отключено 2026-12-04: посты теперь забирает VK-парсер на VPS
+  # (/opt/zapiski-vk). GitHub-парсер оставлен как резерв — только ручной запуск:
+  # Actions -> Run parser -> Run workflow.
   workflow_dispatch:
 
 jobs:
